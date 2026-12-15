@@ -2,7 +2,7 @@
 
 I'm a PhD student in the [TMLR Group](https://bhanml.github.io/group.html) at Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/).
 
-I study **reasoning and learning in foundation models**, focusing on how AI agents use tools and learn from feedback.
+My research explores **reasoning and learning in foundation models**, with a particular interest in **agentic intelligence**. I’m curious about how agents can draw on past experience to solve unfamiliar problems and adapt as their environments change.
 
 [Homepage](https://x1angyulu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=ggu6PsIAAAAJ&hl=en) · [Email](mailto:xiangyulu0129@gmail.com)
 
