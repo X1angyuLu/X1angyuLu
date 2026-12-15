@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="172" viewBox="0 0 960 172">
+  <defs><linearGradient id="sky"><stop stop-color="#101a30"/><stop offset="1" stop-color="#211e46"/></linearGradient></defs>
+  <rect width="960" height="172" rx="18" fill="url(#sky)"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="42" y="83" font-size="48" font-weight="700" letter-spacing="-1.5" fill="#f0f6ff">Xiangyu Lu</text>
+    <text x="44" y="123" font-size="21" letter-spacing="1" fill="#c2cef8">Reasoning · Learning · Agents</text>
+  </g>
+  <g fill="#211e46" stroke="#9aabff" stroke-width="2">
+    <path opacity=".32" fill="none" d="M510 93 C572 93 558 139 623 139 S692 80 745 80 S803 139 856 139 H960 M623 139 C684 139 680 26 745 26 S804 80 856 80 M623 47 C679 47 695 80 745 80 S801 26 856 26 H960"/>
+    <circle cx="623" cy="139" r="5"/><circle cx="745" cy="26" r="5"/><circle cx="856" cy="139" r="5"/><circle cx="856" cy="26" r="5"/>
+    <path stroke-width="3" fill="none" d="M510 93 C572 93 561 47 623 47 S681 122 745 122 S797 80 856 80 H960"/>
+    <circle cx="510" cy="93" r="6"/><circle cx="623" cy="47" r="8"/><circle cx="745" cy="122" r="8"/>
+    <circle cx="856" cy="80" r="21" opacity=".25"/><circle cx="856" cy="80" r="10" fill="#9aabff"/>
+  </g>
+</svg>
