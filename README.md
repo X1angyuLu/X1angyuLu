@@ -6,24 +6,9 @@ My research explores **reasoning and learning in foundation models**, with a par
 
 [Homepage](https://x1angyulu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=ggu6PsIAAAAJ&hl=en) · [Email](mailto:xiangyulu0129@gmail.com)
 
-### Reasoning, evaluation, and improvement
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/tmlr-group/AlphaApollo"><img src="assets/alphaapollo.svg" width="76" alt="AlphaApollo logo"><br><strong>AlphaApollo</strong></a><br>
-      Solve complex problems with tools
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/tmlr-group/AlphaDiana"><img src="assets/alphadiana.svg" width="76" alt="AlphaDiana logo"><br><strong>AlphaDiana</strong></a><br>
-      Measure reasoning on verifiable tasks
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/tmlr-group/AlphaHebe"><img src="assets/alphahebe.svg" width="76" alt="AlphaHebe logo"><br><strong>AlphaHebe</strong></a><br>
-      Improve agents using task feedback
-    </td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://github.com/tmlr-group/AlphaApollo"><img width="32%" src="assets/reasoning.svg" alt="Reasoning — AlphaApollo"></a> <a href="https://github.com/tmlr-group/AlphaDiana"><img width="32%" src="assets/evaluation.svg" alt="Evaluation — AlphaDiana"></a> <a href="https://github.com/tmlr-group/AlphaHebe"><img width="32%" src="assets/improvement.svg" alt="Improvement — AlphaHebe"></a>
+</p>
 
 ### Selected research
 
