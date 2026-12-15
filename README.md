@@ -7,7 +7,7 @@ My research explores **reasoning and learning in foundation models**, with a par
 [Homepage](https://x1angyulu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=ggu6PsIAAAAJ&hl=en) · [Email](mailto:xiangyulu0129@gmail.com)
 
 <p align="center">
-<a href="https://github.com/tmlr-group/AlphaApollo"><img width="32%" src="assets/reasoning.svg" alt="Reasoning — AlphaApollo"></a> <a href="https://github.com/tmlr-group/AlphaDiana"><img width="32%" src="assets/evaluation.svg" alt="Evaluation — AlphaDiana"></a> <a href="https://github.com/tmlr-group/AlphaHebe"><img width="32%" src="assets/improvement.svg" alt="Improvement — AlphaHebe"></a>
+<a href="https://github.com/tmlr-group/AlphaApollo"><img width="32%" src="assets/reasoning.svg" alt="Reasoning — AlphaApollo"></a> <a href="https://github.com/tmlr-group/AlphaDiana"><img width="32%" src="assets/evaluation.svg" alt="Evaluation — AlphaDiana"></a> <a href="https://github.com/tmlr-group/AlphaHebe"><img width="32%" src="assets/improvement-curve.svg" alt="Improvement — AlphaHebe"></a>
 </p>
 
 ### Selected research
