@@ -3,7 +3,7 @@
   <rect width="960" height="172" rx="18" fill="url(#sky)"/>
   <g font-family="Helvetica Neue, Arial, sans-serif">
     <text x="42" y="83" font-size="48" font-weight="700" letter-spacing="-1.5" fill="#162444">Xiangyu Lu</text>
-    <text x="44" y="123" font-size="21" letter-spacing="1" fill="#455884">Reasoning · Learning · Agents</text>
+    <text x="44" y="123" font-size="21" letter-spacing="1" fill="#455884">Towards Agentic Intelligence</text>
   </g>
   <g fill="#eae7ff" stroke="#5467cc" stroke-width="2">
     <path opacity=".32" fill="none" d="M510 93 C572 93 558 139 623 139 S692 80 745 80 S803 139 856 139 H960 M623 139 C684 139 680 26 745 26 S804 80 856 80 M623 47 C679 47 695 80 745 80 S801 26 856 26 H960"/>

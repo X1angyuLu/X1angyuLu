@@ -1,9 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img width="100%" src="assets/banner.svg" alt="Xiangyu Lu — Reasoning, Learning, Agents">
+  <img width="100%" src="assets/banner.svg" alt="Xiangyu Lu — Towards Agentic Intelligence">
 </picture>
 
-I'm a PhD student in the [TMLR Group](https://bhanml.github.io/group.html) at Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/). I study how AI agents **reason, use tools, and learn from feedback**.
+I'm a PhD student in the [TMLR Group](https://bhanml.github.io/group.html) at Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/).
+
+I study **reasoning and learning in foundation models**, focusing on how AI agents use tools and learn from feedback.
 
 [Homepage](https://x1angyulu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=ggu6PsIAAAAJ&hl=en) · [Email](mailto:xiangyulu0129@gmail.com)
 
