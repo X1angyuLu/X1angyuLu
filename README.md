@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img width="100%" src="assets/banner.svg" alt="Xiangyu Lu — Towards Agentic Intelligence">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agentic-intelligence-dark.svg">
+  <img width="100%" src="assets/agentic-intelligence.svg" alt="Xiangyu Lu — Towards Agentic Intelligence">
 </picture>
 
 I'm a PhD student in the [TMLR Group](https://bhanml.github.io/group.html) at Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/).
